@@ -1,0 +1,126 @@
+{
+  "error": {
+    "BAD_REQUEST": "Bad Request",
+    "UNAUTHORIZED": "Unauthorized",
+    "FORBIDDEN": "Forbidden",
+    "NOT_FOUND": "Not Found",
+    "INTERNAL": "Internal Server Error",
+    "INVALID_ERROR": "Invalid Error"
+  },
+  "brand": {
+    "name": "Photo Gallery"
+  },
+  "home": {
+    "title": "Home page",
+    "loggedIn": {
+      "title": "Welcome back!",
+      "description": "You are currently logged in"
+    },
+    "loggedOut": {
+      "title": "Not logged in",
+      "description": "Please sign in to access your account",
+      "helper": "You need to be logged in to view your photos and manage your gallery."
+    },
+    "actions": {
+      "refresh": "Refresh Session"
+    }
+  },
+  "auth": {
+    "actions": {
+      "signIn": "Sign in",
+      "signOut": "Sign Out",
+      "signUp": "Sign up"
+    },
+    "login": {
+      "title": "Welcome back",
+      "description": "Login with your Google account or email",
+      "withGoogle": "Login with Google",
+      "noAccount": "Don't have an account?",
+      "errorTitle": "Error signing in",
+      "errorDescription": "Please try again"
+    },
+    "register": {
+      "title": "Welcome",
+      "description": "Register with your Google account or email",
+      "withGoogle": "Sign up with Google",
+      "haveAccount": "Already have an account?"
+    },
+    "legal": {
+      "prefix": "By clicking continue, you agree to our",
+      "tos": "Terms of Service",
+      "privacy": "Privacy Policy"
+    }
+  },
+  "nav": {
+    "General": "General",
+    "Dashboard": "Dashboard",
+    "Galleries": "Galleries",
+    "Albums": "Albums",
+    "Pages": "Pages",
+    "Auth": "Auth",
+    "Sign In": "Sign In",
+    "Sign Up": "Sign Up",
+    "Errors": "Errors",
+    "Unauthorized": "Unauthorized",
+    "Forbidden": "Forbidden",
+    "Not Found": "Not Found",
+    "Internal Server Error": "Internal Server Error",
+    "Maintenance Error": "Maintenance Error",
+    "Other": "Other",
+    "Settings": "Settings",
+    "Profile": "Profile",
+    "Account": "Account",
+    "Help Center": "Help Center"
+  },
+  "errors": {
+    "401": {
+      "title": "Unauthorized Access",
+      "description": "Please log in with the appropriate credentials to access this resource."
+    },
+    "403": {
+      "title": "Access Forbidden",
+      "description": "You don't have necessary permission to view this resource."
+    },
+    "404": {
+      "title": "Oops! Page Not Found!",
+      "description": "It seems like the page you're looking for does not exist or might have been removed."
+    },
+    "500": {
+      "title": "Oops! Something went wrong :)",
+      "description": "We apologize for the inconvenience. Please try again later."
+    },
+    "503": {
+      "title": "Website is under maintenance!",
+      "description": "The site is not available at the moment. We'll be back online shortly."
+    }
+  },
+  "common": {
+    "and": "and",
+    "actions": {
+      "goBack": "Go Back",
+      "backToHome": "Back to Home",
+      "tryAgain": "Try again",
+      "learnMore": "Learn more",
+      "close": "Close"
+    }
+  },
+  "userMenu": {
+    "upgrade": "Upgrade to Pro",
+    "account": "Account",
+    "billing": "Billing",
+    "notifications": "Notifications",
+    "logout": "Log out"
+  },
+  "sidebar": {
+    "sheet": {
+      "title": "Sidebar",
+      "description": "Displays the mobile sidebar."
+    },
+    "trigger": {
+      "srOnly": "Toggle Sidebar"
+    }
+  },
+  "theme": {
+    "toggle": "Toggle theme"
+  }
+}

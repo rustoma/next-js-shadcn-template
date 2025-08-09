@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: always
+    container_name: postgres-next-js-boilerplate-dev
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=root
+      - POSTGRES_DB=next-js-boilerplate_dev
+    volumes:
+      - pgdata-next-js-boilerplate-dev:/var/lib/postgresql/data
+    networks:
+      - next-js-boilerplate-dev
+    ports:
+      - "5432:5432"
+
+volumes:
+  pgdata-next-js-boilerplate-dev:
+networks:
+  next-js-boilerplate-dev:
